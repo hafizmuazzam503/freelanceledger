@@ -11,3 +11,11 @@
 .ad-medium-banner{margin-top:8px}
 @media(max-width:767px){.ad-leaderboard,.ad-rectangle,.ad-medium-banner{display:none}.ad-mobile-banner{display:block}.adsterra-wrap{margin:8px 0 12px}.adsterra-inline{margin:8px 0}}
 @media(min-width:768px) and (max-width:900px){.ad-leaderboard{display:none}.ad-mobile-banner{display:block}.ad-medium-banner{display:flex}}
+
+/* Additional Adsterra formats and isolated script placements */
+.ad-extra-banners{display:flex;align-items:flex-start;justify-content:center;gap:18px;flex-wrap:wrap;width:100%;margin-top:12px}
+.ad-extra-scripts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;width:100%;margin-top:14px}
+.ad-script-frame{min-width:0;width:100%;border:0;background:transparent}
+.ad-direct-link{display:inline-flex;align-items:center;gap:7px;margin-top:12px;padding:9px 14px;border:1px solid #dfe5d8;border-radius:7px;background:#fff;color:#526d50;text-decoration:none;font-size:10px;font-weight:700}
+@media(max-width:767px){.ad-extra-banners{gap:10px}.ad-extra-banners .ad-frame{max-width:calc(50% - 8px);height:auto;min-height:150px}.ad-extra-scripts{grid-template-columns:1fr}.ad-script-frame{height:110px}}
+@media(min-width:768px) and (max-width:1050px){.ad-extra-scripts{grid-template-columns:1fr 1fr}}
