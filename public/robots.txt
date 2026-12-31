@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://freelanceledger-7xt.pages.dev/sitemap.xml
